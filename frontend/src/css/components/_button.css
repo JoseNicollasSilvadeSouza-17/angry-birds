@@ -1,0 +1,6 @@
+.app__button {
+	padding: 0.5rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06rem;
+	font-weight: 700;
+}

@@ -1,0 +1,14 @@
+.app__form {
+	max-width: 45rem;
+	width: 100%;
+}
+
+.app__fieldset {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.5rem;
+	border: 0.25rem solid #555;
+	padding: 0.5rem;
+}
